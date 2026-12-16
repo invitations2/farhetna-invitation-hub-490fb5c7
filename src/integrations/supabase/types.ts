@@ -80,6 +80,104 @@ export type Database = {
           },
         ]
       }
+      invitation_uploads: {
+        Row: {
+          bucket: string
+          created_at: string
+          ip: string | null
+          path: string
+          updated_at: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          bucket: string
+          created_at?: string
+          ip?: string | null
+          path: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          bucket?: string
+          created_at?: string
+          ip?: string | null
+          path?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: []
+      }
+      invitations: {
+        Row: {
+          audio_url: string | null
+          bride: string
+          created_at: string | null
+          customer_phone: string | null
+          edit_code: string
+          event_date: string
+          event_time: string
+          event_type: string
+          greeting: string | null
+          groom: string
+          id: string
+          is_active: boolean | null
+          map_url: string | null
+          price: number
+          receipt_url: string | null
+          slug: string
+          template_id: string
+          tier: string
+          track: string | null
+          venue: string
+        }
+        ComputedFields: never
+        Insert: {
+          audio_url?: string | null
+          bride: string
+          created_at?: string | null
+          customer_phone?: string | null
+          edit_code: string
+          event_date: string
+          event_time: string
+          event_type: string
+          greeting?: string | null
+          groom: string
+          id?: string
+          is_active?: boolean | null
+          map_url?: string | null
+          price: number
+          receipt_url?: string | null
+          slug: string
+          template_id: string
+          tier: string
+          track?: string | null
+          venue: string
+        }
+        Update: {
+          audio_url?: string | null
+          bride?: string
+          created_at?: string | null
+          customer_phone?: string | null
+          edit_code?: string
+          event_date?: string
+          event_time?: string
+          event_type?: string
+          greeting?: string | null
+          groom?: string
+          id?: string
+          is_active?: boolean | null
+          map_url?: string | null
+          price?: number
+          receipt_url?: string | null
+          slug?: string
+          template_id?: string
+          tier?: string
+          track?: string | null
+          venue?: string
+        }
+        Relationships: []
+      }
       invite_codes: {
         Row: {
           code: string
@@ -344,6 +442,37 @@ export type Database = {
           },
         ]
       }
+      rsvp_responses: {
+        Row: {
+          created_at: string | null
+          guest_name: string
+          guests_count: number | null
+          id: string
+          invitation_slug: string
+          note: string | null
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string | null
+          guest_name: string
+          guests_count?: number | null
+          id?: string
+          invitation_slug: string
+          note?: string | null
+          status: string
+        }
+        Update: {
+          created_at?: string | null
+          guest_name?: string
+          guests_count?: number | null
+          id?: string
+          invitation_slug?: string
+          note?: string | null
+          status?: string
+        }
+        Relationships: []
+      }
       user_roles: {
         Row: {
           id: string
@@ -426,6 +555,10 @@ export type Database = {
           _role: Database["public"]["Enums"]["app_role"]
           _user_id: string
         }
+        Returns: boolean
+      }
+      invitation_can_upload: {
+        Args: { p_bucket: string; p_path: string }
         Returns: boolean
       }
       load_by_code: { Args: { p_code: string }; Returns: Json }
@@ -539,6 +672,15 @@ export type Database = {
           status: string
           tpl: string
         }[]
+      }
+      reserve_invitation_upload: {
+        Args: {
+          p_bucket: string
+          p_extension: string
+          p_guest?: boolean
+          p_slug: string
+        }
+        Returns: string
       }
       roza_client_ip: { Args: Record<PropertyKey, never>; Returns: string }
       roza_new_code: { Args: Record<PropertyKey, never>; Returns: string }
