@@ -1,0 +1,89 @@
+{
+ "source": "github:invitations2/farhetna-invitation-hub",
+ "capabilities": [
+  {
+   "capability": "code",
+   "source": "TanStack Start app (4 React pages, auth, owner dashboards) + static designer and design demos under public/",
+   "outcome": "migrate",
+   "status": "verified",
+   "next_action": "all 41 pages load without errors; tests pass"
+  },
+  {
+   "capability": "schema",
+   "source": "supabase/migrations (9 tables, SQL functions, RLS)",
+   "outcome": "migrate",
+   "status": "verified",
+   "next_action": "applied; order, album order, lookup and guard functions exercised"
+  },
+  {
+   "capability": "records",
+   "source": "source Supabase project (reported empty in source notes)",
+   "outcome": "migrate",
+   "status": "pending",
+   "next_action": "source database reported empty; ask user whether any real orders exist"
+  },
+  {
+   "capability": "auth identities",
+   "source": "Supabase Auth email sign-in for owner",
+   "outcome": "migrate",
+   "status": "pending",
+   "next_action": "email sign-in enabled; owner must sign up with rehabyasser009@gmail.com and confirm email"
+  },
+  {
+   "capability": "authorization",
+   "source": "user_roles + has_role, _authenticated routes",
+   "outcome": "migrate",
+   "status": "pending",
+   "next_action": "anon cannot read orders (verified); admin dashboard needs owner account to verify"
+  },
+  {
+   "capability": "uploaded file bytes",
+   "source": "storage buckets songs/photos/memories (reported missing in source)",
+   "outcome": "migrate",
+   "status": "verified",
+   "next_action": "three private buckets created; anonymous upload and media redirect verified; one 6-byte test file voices/zz-test-import/t1.mp3 remains in songs"
+  },
+  {
+   "capability": "external providers",
+   "source": "none detected (WhatsApp/Facebook links only)",
+   "outcome": "n/a",
+   "status": "verified",
+   "next_action": ""
+  },
+  {
+   "capability": "public endpoints",
+   "source": "src/routes/api/public/album.ts, media/$bucket/$.ts",
+   "outcome": "migrate",
+   "status": "verified",
+   "next_action": ""
+  },
+  {
+   "capability": "callbacks/webhooks/schedules",
+   "source": "none detected",
+   "outcome": "n/a",
+   "status": "verified",
+   "next_action": "none in source"
+  },
+  {
+   "capability": "secrets",
+   "source": ".env holds only publishable Supabase values",
+   "outcome": "replace with this project's Cloud values",
+   "status": "verified",
+   "next_action": "static pages repointed to this project's backend"
+  },
+  {
+   "capability": "cutover",
+   "source": "farhetnainvite.com references",
+   "outcome": "pending user's domain",
+   "status": "pending",
+   "next_action": "farhetnainvite.com mentions remain until user's address is known"
+  },
+  {
+   "capability": "verification",
+   "source": "",
+   "outcome": "",
+   "status": "pending",
+   "next_action": "owner dashboard after owner signs up; published site check"
+  }
+ ]
+}
