@@ -7,9 +7,12 @@
 - [ ] Old address farhetnainvite.com still shows in the designer's link field, the album QR card and some share-image tags; replace once the user's own address is known.
 - [ ] Confirm the mirrored pages (`/studio.html`, `/<design>/index.html`) are served after publishing (only checked in preview).
 - [ ] The couple's own gift field in the designer still says InstaPay (it is the couple's account, not the shop's); change only if the user asks.
-- [ ] Owner pages (/orders, /albums) exist but are unverified: waits on the owner signing up at /auth with rehabyasser009@gmail.com and confirming the email.
+- [x] Owner signed up and is admin on her own Supabase; a small ✿ link at the bottom of the home page opens /auth → /orders.
 - [x] Imported from GitHub into this project; database, upload storage and email sign-in set up on this project's backend, designer/demos repointed to it.
 - [x] Tested all pages and the order/upload flow; fixed missing album demo images and disabled email sign-in. Remaining problems are the open items above.
 - [x] Home screen rebuilt in the pink rose look from the owner's reference (new background, real text and buttons on top); bottom of the site is pink; prices set to 150 (premium) / 100 (others).
 - [ ] Bundle prices (5 invitations 400, 10 for 600, 50 for 899), custom design 450 and prices shown outside Egypt are unchanged and no longer fit the 100/150 prices; waits on the owner's new numbers.
 - [ ] Reference image also shows an English "ROZA RSVP" logo with a rose; the site still shows the رُوزا logo. Change only if the owner asks.
+- [x] Backend moved from Lovable Cloud to the owner's own Supabase project (lamsa design); all pages repointed and the order, upload and media flow re-tested there.
+- [ ] Two old test orders (roza-check-20261213, roza-audit-20261214, priced in dollars) and two test albums sit in the owner's database; delete only if she asks.
+- [ ] Owner wants visitors served from GitHub: GitHub Pages cannot run this site's server parts; waits on her choice between publishing on Lovable or an outside host fed from GitHub.
