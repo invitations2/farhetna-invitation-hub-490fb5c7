@@ -5,8 +5,8 @@ window.FM = {
   price: 399,          // standalone album, EGP
   magPrice: 299,       // My Magazine (The Surprise), EGP
   addon: 249,          // with an invitation order, EGP
-  sbUrl: "https://tnliruguniazjvunjvsj.supabase.co",
-  sbKey: "sb_publishable_u0URrKGJzuTpjYA29FRNXg_UBZLuC4n",
+  sbUrl: "https://omstbitkttkcwnaaotgc.supabase.co",
+  sbKey: "sb_publishable_TcePzXV7JKvbiFSvv4zQnw_F0DFKvAG",
   bucket: "memories",
   site: location.origin,
   maxVideoMB: 50,      // Supabase free plan: 50MB per file
