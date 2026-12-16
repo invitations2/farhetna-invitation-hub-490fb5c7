@@ -10,3 +10,6 @@
 - [ ] Owner pages (/orders, /albums) exist but are unverified: waits on the owner signing up at /auth with rehabyasser009@gmail.com and confirming the email.
 - [x] Imported from GitHub into this project; database, upload storage and email sign-in set up on this project's backend, designer/demos repointed to it.
 - [x] Tested all pages and the order/upload flow; fixed missing album demo images and disabled email sign-in. Remaining problems are the open items above.
+- [x] Home screen rebuilt in the pink rose look from the owner's reference (new background, real text and buttons on top); bottom of the site is pink; prices set to 150 (premium) / 100 (others).
+- [ ] Bundle prices (5 invitations 400, 10 for 600, 50 for 899), custom design 450 and prices shown outside Egypt are unchanged and no longer fit the 100/150 prices; waits on the owner's new numbers.
+- [ ] Reference image also shows an English "ROZA RSVP" logo with a rose; the site still shows the رُوزا logo. Change only if the owner asks.

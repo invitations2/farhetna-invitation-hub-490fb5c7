@@ -2412,8 +2412,8 @@ const CFG={
   sbUrl:"https://tnliruguniazjvunjvsj.supabase.co",
   sbKey:"sb_publishable_u0URrKGJzuTpjYA29FRNXg_UBZLuC4n",
   whatsapp:"201060692738",
-  price:"٢٩٩ جنيه",
-  pricePremium:"٢٩٩ جنيه",
+  price:"١٠٠ جنيه",
+  pricePremium:"١٥٠ جنيه",
   premium:["yqt","pgt","snd","swp","enp","rvl","olg","ivy","swn","olv","gld","lav","brd","bbl","ilr","pls","bhy","uws","bgd","sgp","sgm","ilt","tsn","azl","gdc","sga","bsw"],
   instapay:"01095777342",
   site:location.origin+"/",
@@ -3607,7 +3607,7 @@ function setMode(code){useCode=code;$("orderBox").hidden=code;$("codeBox").hidde
 $("haveCode").onclick=()=>setMode(true);$("noCode").onclick=()=>setMode(false);
 /* outside Egypt: the abroad price (charged in EGP) */
 if(window.FG&&FG.abroad){CFG.price=FG.label("basic");CFG.pricePremium=FG.label("premium");}
-function priceOf(o){if(o.tpl==="ssg"||o.tpl==="ssb")return window.FG&&FG.abroad?FG.label("sebouStory"):"١٩٩ جنيه";if(isRb(o.tpl))return window.FG&&FG.abroad?FG.label("milestone"):"٢٤٩ جنيه";if(isKid(o.tpl))return window.FG&&FG.abroad?FG.label("birthday"):"١٤٩ جنيه";return CFG.premium.includes(o.tpl)?CFG.pricePremium:CFG.price;}
+function priceOf(o){if(o.tpl==="ssg"||o.tpl==="ssb")return window.FG&&FG.abroad?FG.label("sebouStory"):"١٠٠ جنيه";if(isRb(o.tpl))return window.FG&&FG.abroad?FG.label("milestone"):"١٥٠ جنيه";if(isKid(o.tpl))return window.FG&&FG.abroad?FG.label("birthday"):"١٠٠ جنيه";return CFG.premium.includes(o.tpl)?CFG.pricePremium:CFG.price;}
 $("linkBtn").onclick=()=>{const o=collect();
   if(!o.groom||(!o.bride&&!/اختياري/.test(($("lBride")||{}).textContent||""))){toast("اكتبي اسم العريس والعروسة الأول");return;}
   if(!o.date){toast("اختاري تاريخ المناسبة الأول 📅");$("date").scrollIntoView({behavior:"smooth",block:"center"});return;}
