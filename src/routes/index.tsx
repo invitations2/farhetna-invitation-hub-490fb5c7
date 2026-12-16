@@ -6,7 +6,7 @@ import heroRoses from "@/assets/roza-hero-roses.webp.asset.json";
 import closingScene from "@/assets/roza-closing-scene.webp.asset.json";
 import pinkSatinBand from "@/assets/roza-pink-satin-band.webp.asset.json";
 import type { MouseEvent as ReactMouseEvent } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 
 export const Route = createFileRoute("/")({
@@ -789,7 +789,7 @@ function ImportedFooter() {
           <li className="items-center flex gap-[8px]"><svg className="fill-none h-[22px] w-[22px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.6-4-5.6-4a4 4 0 0 0 0 8c2 0 3.6-1.4 5.6-4zm0 0c2 2.6 3.6 4 5.6 4a4 4 0 0 0 0-8c-2 0-3.6 1.4-5.6 4z" /></svg>لينك واحد لكل ضيوفك</li>
         </ul>
         <div className="ft7-social items-center flex gap-[12px] [@media(min-width:900px)]:flex-wrap [@media(min-width:900px)]:col-start-3 [@media(min-width:900px)]:row-start-1 [@media(min-width:900px)]:justify-center [@media(min-width:900px)]:justify-self-end"><span className="text-[#5a2632] text-[16px]">تابعينا</span><a className="items-center rounded-[50%] flex h-[50px] justify-center no-underline w-[50px]" aria-label="فيسبوك رُوزا" href="https://www.facebook.com/rehab.abdelrahman.846809" rel="noopener" target="_blank"><svg className="fill-none h-[24px] w-[24px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 21v-7.5h2.6l.5-3.2h-3.1V8.4c0-1 .4-1.7 1.8-1.7h1.5V3.9c-.7-.1-1.5-.2-2.3-.2-2.4 0-4 1.5-4 4.1v2.5H8.9v3.2h2.6V21" /></svg></a><a className="items-center rounded-[50%] flex h-[50px] justify-center no-underline w-[50px]" aria-label="واتساب رُوزا" href="https://wa.me/201060692738?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B1%D9%8F%D9%88%D8%B2%D8%A7%20%F0%9F%A4%8D%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AF%D8%B9%D9%88%D8%A9" rel="noopener" target="_blank"><svg className="fill-none h-[24px] w-[24px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.6 18.6z" /><path d="M9.2 8.6c-.4 1.6.8 4 3 5.4 1.3.8 2.3 1 3 .7l.6-1.2-1.7-.9-.8.8c-1.2-.5-2.2-1.5-2.7-2.7l.8-.8-.9-1.7z" /></svg></a></div>
-        <p className="ft7-copy text-[#6a3a45] text-[15px] w-full [border-top:1px_solid_rgba(109,42,58,.25)] [@media(min-width:900px)]:col-start-1 [@media(min-width:900px)]:col-end-[-1]">© 2026 رُوزا · جميع الحقوق محفوظة</p>
+        <p className="ft7-copy text-[#6a3a45] text-[15px] w-full [border-top:1px_solid_rgba(109,42,58,.25)] [@media(min-width:900px)]:col-start-1 [@media(min-width:900px)]:col-end-[-1]">© 2026 رُوزا · جميع الحقوق محفوظة <Link to="/auth" aria-label="دخول الإدارة" className="inline-block px-[10px] py-[6px] text-[#6a3a45] no-underline opacity-40">✿</Link></p>
       </div>
     </footer>
   );
