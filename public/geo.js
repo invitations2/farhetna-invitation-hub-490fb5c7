@@ -74,7 +74,7 @@
       w.querySelector("select").onchange=function(e){FG.setCountry(e.target.value)}},
     /* note for visitors outside Egypt until card payments are live */
     cardNote:function(host,where){if(!abroad||!host||host.querySelector(".fg-cn"))return;var d=document.createElement("p");d.className="fg-cn";
-      d.innerHTML='💳 بتدفعي من برا مصر؟ الدفع بالكارت جاي قريب. لحد ما يتفعّل، <a href="https://wa.me/201060692738" target="_blank" rel="noopener">كلّمينا على واتساب</a> ونظبطلك الدفع.';
+      d.innerHTML='💳 بتدفعي من برا مصر؟ الدفع بالكارت جاي قريب. لحد ما يتفعّل، <a href="https://wa.me/201060692738?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%B1%D9%8F%D9%88%D8%B2%D8%A7%20%F0%9F%A4%8D%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AF%D9%81%D8%B9%20%D9%85%D9%86%20%D8%A8%D8%B1%D8%A7%20%D9%85%D8%B5%D8%B1" target="_blank" rel="noopener">كلّمينا على واتساب</a> ونظبطلك الدفع.';
       host.insertAdjacentElement(where||"afterbegin",d)},
     /* goes into the order's source record so the admin sees where it came from */
     info:function(){return cur?{country:code,abroad:abroad,currency:row[2]}:{country:code,abroad:abroad}}
